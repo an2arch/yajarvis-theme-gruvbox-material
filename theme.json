@@ -3,6 +3,10 @@
   "name": "Gruvbox Material",
   "author": "an2arch",
   "scheme": "dark",
+  "screenshots": [
+    "screenshots/dashboard.webp",
+    "screenshots/mobile.webp"
+  ],
   "vars": {
     "--bg0": "#282828",
     "--bg": "#282828",
