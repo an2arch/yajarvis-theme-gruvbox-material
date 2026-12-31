@@ -6,7 +6,9 @@
 
 ![Главная страница YaJarvis на компьютере](screenshots/dashboard.webp)
 
-[Мобильный вид](screenshots/mobile.webp)
+- [Главная с виджетами](screenshots/home-widgets.webp)
+- [Настройки звука](screenshots/settings-audio.webp)
+- [Настройки иконок «Медный контур»](screenshots/settings-icons.webp)
 
 ## Установка
 

@@ -5,7 +5,9 @@
   "scheme": "dark",
   "screenshots": [
     "screenshots/dashboard.webp",
-    "screenshots/mobile.webp"
+    "screenshots/home-widgets.webp",
+    "screenshots/settings-audio.webp",
+    "screenshots/settings-icons.webp"
   ],
   "vars": {
     "--bg0": "#282828",
